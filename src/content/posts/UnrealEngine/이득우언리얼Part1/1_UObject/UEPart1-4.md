@@ -5,7 +5,7 @@ description: '언리얼 오브젝트 DOCS를 읽어보며 필요성과 특징 �
 image: '' 
 tags: [Unreal Engine, C++]
 category: 'Unreal Engine'
-draft: false 
+draft: true
 lang: 'ko'
 ---
 > "이득우의 언리얼 프로그래밍 Part1 - 언리얼 C++의 이해" 학습 내용을 정리한 강의 노트입니다.   
