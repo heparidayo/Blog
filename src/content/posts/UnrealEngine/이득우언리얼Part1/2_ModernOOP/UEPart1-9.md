@@ -5,7 +5,7 @@ description: '[OOP 3/3] - 발행-구독(Pub/Sub) 패턴의 이해, 델리게이�
 image: '' 
 tags: [Unreal Engine, C++, OOP]
 category: 'Unreal Engine'
-draft: false 
+draft: true
 lang: 'ko'
 ---
 

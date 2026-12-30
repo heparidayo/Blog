@@ -5,7 +5,7 @@ description: '[OOP 2/3] - 포함 관계에서 SubObject생성, 안전한 참조�
 image: '' 
 tags: [Unreal Engine, C++, OOP]
 category: 'Unreal Engine'
-draft: false 
+draft: true
 lang: 'ko'
 ---
 

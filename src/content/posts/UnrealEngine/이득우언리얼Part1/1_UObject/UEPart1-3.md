@@ -5,7 +5,7 @@ description: '언리얼 C++의 Int, TChar, FString, FName과 같은 타입과 �
 image: '' 
 tags: [Unreal Engine, C++]
 category: 'Unreal Engine'
-draft: false 
+draft: true
 lang: 'ko'
 ---
 
