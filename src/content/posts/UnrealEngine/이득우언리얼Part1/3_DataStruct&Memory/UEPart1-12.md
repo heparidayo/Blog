@@ -5,7 +5,7 @@ description: '언리얼 GC의 동작 원리와 주의점 및 C++ 클래스를 �
 image: '' 
 tags: [Unreal Engine, C++, GC]
 category: 'Unreal Engine'
-draft: false 
+draft: true
 lang: 'ko'
 ---
 
