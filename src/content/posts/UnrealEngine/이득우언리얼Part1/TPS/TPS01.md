@@ -1,5 +1,5 @@
 ---
-title: '[UE5] 개발 환경 구축 및 네트워크 세션 설계'
+title: 'UE5 초기 개발 환경 정리'
 published: 2026-02-15
 description: 'UE5.7 기준 데디케이티드 서버, GAS, Enhanced Input 환경 구축과 세션 기반 네트워크 연결 테스트 통합 정리'
 image: ''
