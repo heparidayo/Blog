@@ -5,7 +5,7 @@ description: '언리얼 C++에서 클래스 생성시에 보이는 UCLASS()와 X
 image: ''
 tags: [Unreal Engine, C++]
 category: 'Unreal Engine'
-draft: false 
+draft: true
 lang: ''
 ---
 > 강의 외적인 의문을 정리한 번외 파트입니다.         
