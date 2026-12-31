@@ -24,6 +24,33 @@ export default defineConfig({
 	site: "https://heparidayo.com",
 	base: "/",
 	trailingSlash: "always",
+	// Preserve old public URLs after consolidating articles.
+	redirects: {
+		"/posts/unrealengine/pcg/pcg02":
+			"/posts/unrealengine/pcg/pcg01/",
+		"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-2":
+			"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-1/",
+		"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-3":
+			"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-1/",
+		"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-3ex":
+			"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-1/",
+		"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-4":
+			"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-1/",
+		"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-5":
+			"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-1/",
+		"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-6":
+			"/posts/unrealengine/이득우언리얼part1/1_uobject/uepart1-1/",
+		"/posts/unrealengine/이득우언리얼part1/2_modernoop/uepart1-8":
+			"/posts/unrealengine/이득우언리얼part1/2_modernoop/uepart1-7/",
+		"/posts/unrealengine/이득우언리얼part1/2_modernoop/uepart1-9":
+			"/posts/unrealengine/이득우언리얼part1/2_modernoop/uepart1-7/",
+		"/posts/unrealengine/이득우언리얼part1/3_datastructmemory/uepart1-11":
+			"/posts/unrealengine/이득우언리얼part1/3_datastructmemory/uepart1-10/",
+		"/posts/unrealengine/이득우언리얼part1/3_datastructmemory/uepart1-12":
+			"/posts/unrealengine/이득우언리얼part1/3_datastructmemory/uepart1-10/",
+		"/posts/unrealengine/이득우언리얼part1/4_assets/uepart1-13-1415":
+			"/posts/unrealengine/이득우언리얼part1/3_datastructmemory/uepart1-10/",
+	},
 	integrations: [
 		tailwind({
 			nesting: true,
